@@ -43,11 +43,11 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "helium";
-  version = "0.22.5.1";
+  version = "0.22.6.1";
 
   src = fetchurl {
     url = "https://github.com/imputnet/helium-linux/releases/download/${finalAttrs.version}/helium-bin_${finalAttrs.version}-1_amd64.deb";
-    hash = "sha256-JtcQveXPkQ7qlaGukKBdbu7PjPSIhecxM5c1Zio+fCk=";
+    hash = "sha256-cS5heXGUdOhrI+XXTlLYG0vXVkUA8o3RyiTObzh8vrw=";
   };
 
   nativeBuildInputs = [
